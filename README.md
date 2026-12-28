@@ -62,8 +62,6 @@ flowchart LR
 - **Engineering:** GitHub Actions CI/CD, OIDC, pytest, ruff.
 - **Front end:** a plain HTML/JavaScript page with an SVG map, on Hugging Face Spaces.
 
-## How it was Built
-
 | Notebook | What it covers |
 |---|---|
 | [01 Data profiling](notebooks/01_data_profiling.ipynb) | Data quality, coverage by borough and year, cleaning rules |
@@ -82,7 +80,7 @@ bootstrap.yaml   GitHub-to-AWS deploy permissions
 
 ## Data and Limitations
 
-- **Data:** [Planning London Datahub](https://www.london.gov.uk/programmes-strategies/planning/digital-planning/planning-london-datahub), Greater London Authority, used with permission. The data and trained models are not in this repository; the scripts above rebuild them.
+- **Data:** [Planning London Datahub](https://www.london.gov.uk/programmes-strategies/planning/digital-planning/planning-london-datahub), Greater London Authority. The data and trained models are not in this repository.
 - **What the risk model can't see:** It reads only the description, borough and type, not drawings, objections or planning policy. It's a guide, not a verdict.
 - **Limited by the data itself:** Identical descriptions are sometimes filed under different types, which caps text-only classification at about 91% accuracy. Councils don't publish refusal reasons in this dataset.
 - **Drift:** Refusal rates may change over time, so the risk model should be recalibrated as new decisions arrive.
